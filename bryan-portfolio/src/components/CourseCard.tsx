@@ -9,7 +9,7 @@ interface CourseCardProps {
 
 export default function CourseCard({ title, institution, image, certificateUrl }: CourseCardProps) {
   return (
-    <article className="flex min-h-28 items-center gap-4 rounded-2xl border border-slate-200 bg-white/80 p-4 transition hover:border-indigo-200 hover:shadow-md dark:border-slate-800 dark:bg-slate-900/70 dark:hover:border-indigo-800">
+    <article className="group flex min-h-32 items-center gap-4 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm shadow-slate-950/5 transition duration-200 hover:-translate-y-0.5 hover:border-indigo-300 hover:shadow-md motion-reduce:transform-none motion-reduce:transition-none dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-700">
       {image && (
         <img
           src={image}
@@ -20,7 +20,7 @@ export default function CourseCard({ title, institution, image, certificateUrl }
         />
       )}
       <div className="min-w-0 flex-1">
-        <h3 className="text-sm font-bold leading-5 text-slate-900 dark:text-slate-100">{title}</h3>
+        <h3 className="text-base font-bold leading-6 tracking-[-0.02em] text-slate-950 dark:text-white">{title}</h3>
         <p className="mt-1 text-xs font-medium text-slate-600 dark:text-slate-300">{institution}</p>
       </div>
       {certificateUrl && (

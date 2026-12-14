@@ -4,7 +4,7 @@ const hobbyCardClassName = 'rounded-2xl border border-slate-200 bg-white/80 p-5 
 
 export default function Footer() {
   return (
-    <footer className="flex flex-col gap-10 border-t border-slate-200 pt-10 dark:border-slate-800">
+    <footer className="flex flex-col gap-8 border-t border-slate-200 pt-12 dark:border-slate-800">
       <section aria-labelledby="story-heading" className="rounded-3xl border border-indigo-100 bg-gradient-to-br from-white to-indigo-50/80 p-6 sm:p-8 dark:border-slate-800 dark:from-slate-900 dark:to-indigo-950/30">
         <p className="text-sm font-semibold uppercase tracking-[0.16em] text-indigo-700 dark:text-indigo-300">The person behind the code</p>
         <h2 id="story-heading" className="mt-2 text-2xl font-bold tracking-tight text-slate-950 sm:text-3xl dark:text-white">How I got into Computer Engineering</h2>
@@ -34,7 +34,7 @@ export default function Footer() {
         </div>
       </section>
 
-      <section aria-labelledby="soft-skills-heading" className="flex flex-col items-center gap-4 rounded-3xl border border-slate-200 bg-white/70 px-5 py-7 text-center dark:border-slate-800 dark:bg-slate-900/60">
+      <section aria-labelledby="soft-skills-heading" className="flex flex-col items-center gap-5 rounded-3xl border border-slate-200 bg-white/70 px-6 py-8 text-center dark:border-slate-800 dark:bg-slate-900/60 sm:px-8 sm:py-9">
         <div>
           <p className="text-sm font-semibold uppercase tracking-[0.16em] text-indigo-700 dark:text-indigo-300">How I work</p>
           <h2 id="soft-skills-heading" className="mt-1 text-xl font-bold text-slate-950 dark:text-white">Soft skills</h2>

@@ -7,17 +7,66 @@
     text-size-adjust: 100%;
   }
 
+  :root {
+    --color-slate-50: #f5f5ed;
+    --color-slate-100: #e9ebdf;
+    --color-slate-200: #d7dac9;
+    --color-slate-300: #bbc1ac;
+    --color-slate-400: #99a48a;
+    --color-slate-500: #68755a;
+    --color-slate-600: #5d6854;
+    --color-slate-700: #45503e;
+    --color-slate-800: #2d392f;
+    --color-slate-900: #1c2920;
+    --color-slate-950: #101914;
+    --color-indigo-50: #f2f6e7;
+    --color-indigo-100: #e5efca;
+    --color-indigo-200: #cfdfa2;
+    --color-indigo-300: #bad477;
+    --color-indigo-400: #9fbf50;
+    --color-indigo-500: #789b32;
+    --color-indigo-600: #5e7e26;
+    --color-indigo-700: #4b631f;
+    --color-indigo-800: #3b4f1b;
+    --color-indigo-900: #2f4018;
+    --color-indigo-950: #243313;
+    --color-sky-100: #d9f5f1;
+    --color-sky-950: #0d3939;
+    --color-emerald-50: #e5f7f0;
+    --color-emerald-200: #a9e4cc;
+    --color-emerald-500: #39b980;
+    --color-emerald-800: #146645;
+    --color-emerald-900: #104a36;
+    --font-sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-display: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  }
+
   body {
     min-width: 320px;
     min-height: 100vh;
-    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: var(--color-slate-50);
+    background-image: radial-gradient(circle, rgb(69 80 62 / 0.12) 1px, transparent 1px);
+    background-size: 24px 24px;
+    background-attachment: fixed;
+    font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
 
+  .dark body {
+    background-color: var(--color-slate-950);
+    background-image: radial-gradient(circle, rgb(186 212 119 / 0.13) 1px, transparent 1px);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+  }
+
   ::selection {
-    background-color: rgb(199 210 254);
-    color: rgb(30 27 75);
+    background-color: var(--color-indigo-200);
+    color: var(--color-slate-950);
   }
 }
 

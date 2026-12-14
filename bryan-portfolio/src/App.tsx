@@ -12,7 +12,7 @@ function App() {
   }, [isDark])
 
   return (
-    <div className="relative isolate min-h-screen overflow-hidden bg-[#f7f8fc] text-slate-800 transition-colors dark:bg-[#0c1220] dark:text-slate-100">
+    <div className="relative isolate min-h-screen overflow-hidden bg-transparent text-slate-800 transition-colors dark:text-slate-100">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -top-48 left-1/2 -z-10 h-[34rem] w-[52rem] -translate-x-1/2 rounded-full bg-indigo-200/50 blur-3xl dark:bg-indigo-950/50"
@@ -32,7 +32,16 @@ function App() {
         {isDark ? <Sun aria-hidden="true" className="h-5 w-5" /> : <Moon aria-hidden="true" className="h-5 w-5" />}
       </button>
 
-      <div className="relative mx-auto flex max-w-5xl flex-col gap-10 px-5 pb-12 pt-20 sm:gap-14 sm:px-8 sm:pt-24">
+      <div className="relative mx-auto flex max-w-6xl flex-col gap-10 px-4 pb-12 pt-20 sm:gap-16 sm:px-8 sm:pb-16 sm:pt-24">
+        <nav aria-label="Main navigation" className="rounded-2xl border border-slate-200/80 bg-white/75 p-1.5 shadow-sm shadow-slate-900/5 backdrop-blur-md dark:border-slate-800 dark:bg-slate-900/80">
+          <ul className="grid grid-cols-2 gap-1 sm:flex sm:flex-wrap sm:justify-center">
+            <li><a href="#about-heading" className="flex min-h-11 items-center justify-center rounded-xl px-3 py-2 text-center text-sm font-semibold text-slate-700 transition hover:bg-indigo-50 hover:text-indigo-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-indigo-300 dark:text-slate-200 dark:hover:bg-slate-800 dark:hover:text-indigo-200 dark:focus-visible:ring-indigo-700">About me</a></li>
+            <li><a href="#experience-heading" className="flex min-h-11 items-center justify-center rounded-xl px-3 py-2 text-center text-sm font-semibold text-slate-700 transition hover:bg-indigo-50 hover:text-indigo-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-indigo-300 dark:text-slate-200 dark:hover:bg-slate-800 dark:hover:text-indigo-200 dark:focus-visible:ring-indigo-700">Experience</a></li>
+            <li><a href="#projects-heading" className="flex min-h-11 items-center justify-center rounded-xl px-3 py-2 text-center text-sm font-semibold text-slate-700 transition hover:bg-indigo-50 hover:text-indigo-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-indigo-300 dark:text-slate-200 dark:hover:bg-slate-800 dark:hover:text-indigo-200 dark:focus-visible:ring-indigo-700">Projects</a></li>
+            <li><a href="#courses-heading" className="flex min-h-11 items-center justify-center rounded-xl px-3 py-2 text-center text-sm font-semibold text-slate-700 transition hover:bg-indigo-50 hover:text-indigo-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-indigo-300 dark:text-slate-200 dark:hover:bg-slate-800 dark:hover:text-indigo-200 dark:focus-visible:ring-indigo-700">Courses &amp; certifications</a></li>
+            <li className="col-span-2 sm:col-span-1"><a href="#story-heading" className="flex min-h-11 items-center justify-center rounded-xl px-3 py-2 text-center text-sm font-semibold text-slate-700 transition hover:bg-indigo-50 hover:text-indigo-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-indigo-300 dark:text-slate-200 dark:hover:bg-slate-800 dark:hover:text-indigo-200 dark:focus-visible:ring-indigo-700">My story</a></li>
+          </ul>
+        </nav>
         <Header />
         <Body />
         <Footer />

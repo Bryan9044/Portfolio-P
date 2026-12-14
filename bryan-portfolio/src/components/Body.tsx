@@ -12,14 +12,14 @@ import CourseCard from './CourseCard'
 import ProjectCard from './ProjectCard'
 import TechBadge from './TechBadge'
 
-const sectionHeadingClassName = 'text-2xl font-bold tracking-tight text-slate-950 sm:text-3xl dark:text-white'
+const sectionHeadingClassName = 'text-3xl font-extrabold tracking-[-0.045em] text-slate-950 sm:text-4xl dark:text-white'
 const sectionEyebrowClassName = 'text-sm font-semibold uppercase tracking-[0.16em] text-indigo-700 dark:text-indigo-300'
-const timelineCardClassName = 'relative rounded-2xl border border-slate-200 bg-white/80 p-5 shadow-sm shadow-slate-950/5 sm:p-6 dark:border-slate-800 dark:bg-slate-900/70 dark:shadow-black/10'
-const timelineDotClassName = 'absolute -left-[2.15rem] top-7 h-4 w-4 rounded-full border-4 border-[#f7f8fc] bg-indigo-600 ring-1 ring-indigo-200 dark:border-[#0c1220] dark:bg-indigo-400 dark:ring-indigo-800'
+const timelineCardClassName = 'relative rounded-[1.5rem] border border-slate-200/90 bg-white/85 p-5 shadow-sm shadow-slate-950/5 sm:p-7 dark:border-slate-800 dark:bg-slate-900/75 dark:shadow-black/10'
+const timelineDotClassName = 'absolute -left-[1.7rem] top-7 h-4 w-4 rounded-full border-4 border-slate-50 bg-indigo-600 ring-1 ring-indigo-200 sm:-left-[2.15rem] dark:border-slate-950 dark:bg-indigo-300 dark:ring-indigo-800'
 
 export default function Body() {
   return (
-    <main className="flex flex-col gap-12 sm:gap-16">
+    <main className="flex flex-col gap-10 sm:gap-16">
       <section aria-labelledby="technology-heading" className="flex flex-col gap-4">
         <div>
           <p className={sectionEyebrowClassName}>My toolkit</p>
@@ -39,21 +39,21 @@ export default function Body() {
       <section aria-labelledby="experience-heading" className="flex flex-col gap-6">
         <div>
           <p className={sectionEyebrowClassName}>Where I have contributed</p>
-          <h2 id="experience-heading" className={`${sectionHeadingClassName} mt-1`}>Experience</h2>
+          <h2 id="experience-heading" className="mt-1 text-4xl font-extrabold tracking-[-0.05em] text-slate-950 sm:text-5xl dark:text-white">Experience</h2>
         </div>
         <div className="ml-3 flex flex-col gap-5 border-l-2 border-indigo-200 pl-6 dark:border-indigo-900">
           <article className={timelineCardClassName}>
             <span aria-hidden="true" className={timelineDotClassName} />
             <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
               <div>
-                <h3 className="text-lg font-bold text-slate-900 dark:text-white">Qcarne Loyalty &amp; Ticket Management System</h3>
+                <h3 className="text-xl font-bold leading-tight tracking-[-0.025em] text-slate-950 dark:text-white">Qcarne Loyalty &amp; Ticket Management System</h3>
                 <p className="mt-1 text-sm font-medium text-indigo-800 dark:text-indigo-300">Full-Stack Developer</p>
               </div>
               <span className="w-fit shrink-0 rounded-full bg-indigo-50 px-3 py-1 text-xs font-semibold text-indigo-800 dark:bg-indigo-950 dark:text-indigo-200">
                 <time dateTime="2026-02-13">Feb 13</time> – <time dateTime="2026-03-16">Mar 16, 2026</time>
               </span>
             </div>
-            <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-6 text-slate-600 marker:text-indigo-500 dark:text-slate-300">
+            <ul className="mt-4 list-disc space-y-2 pl-5 text-base leading-7 text-slate-600 marker:text-indigo-500 sm:text-sm sm:leading-6 dark:text-slate-300">
               <li>Built the full-stack admin module for a loyalty stamp system, including unique supervisor codes to validate qualifying purchases and award stamps.</li>
               <li>Implemented worker management (CRUD) and an action history log for auditing and tracking.</li>
               <li>Collaborated with a small team on a real-world project for a meat products company.</li>
@@ -64,14 +64,14 @@ export default function Body() {
             <span aria-hidden="true" className={timelineDotClassName} />
             <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
               <div>
-                <h3 className="text-lg font-bold text-slate-900 dark:text-white">Vehicle Repair Shop Management System</h3>
+                <h3 className="text-xl font-bold leading-tight tracking-[-0.025em] text-slate-950 dark:text-white">Vehicle Repair Shop Management System</h3>
                 <p className="mt-1 text-sm font-medium text-indigo-800 dark:text-indigo-300">Full-Stack Developer</p>
               </div>
               <span className="w-fit shrink-0 rounded-full bg-indigo-50 px-3 py-1 text-xs font-semibold text-indigo-800 dark:bg-indigo-950 dark:text-indigo-200">
                 <time dateTime="2026-03-15">Mar 15</time> – <time dateTime="2026-06-12">Jun 12, 2026</time>
               </span>
             </div>
-            <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-6 text-slate-600 marker:text-indigo-500 dark:text-slate-300">
+            <ul className="mt-4 list-disc space-y-2 pl-5 text-base leading-7 text-slate-600 marker:text-indigo-500 sm:text-sm sm:leading-6 dark:text-slate-300">
               <li>Built a full-stack system for the repair workflow: vehicle intake, mechanic diagnosis, repairs, and required parts.</li>
               <li>Implemented automatic cost calculation and PDF generation for client quotes and invoices.</li>
               <li>Developed as part of a university project at TEC, collaborating with a small team.</li>
@@ -83,9 +83,9 @@ export default function Body() {
       <section aria-labelledby="projects-heading" className="flex flex-col gap-6">
         <div>
           <p className={sectionEyebrowClassName}>Selected work</p>
-          <h2 id="projects-heading" className={`${sectionHeadingClassName} mt-1`}>Projects</h2>
+          <h2 id="projects-heading" className="mt-1 font-display text-4xl font-extrabold tracking-[-0.05em] text-slate-950 sm:text-5xl dark:text-white">Projects</h2>
         </div>
-        <div className="grid gap-5 md:grid-cols-2">
+        <div className="grid items-stretch gap-6 md:grid-cols-2 xl:grid-cols-3">
           <ProjectCard
             title="File Manager in Java"
             image={GestorArchivos}
@@ -114,7 +114,7 @@ export default function Body() {
       <section aria-labelledby="courses-heading" className="flex flex-col gap-6">
         <div>
           <p className={sectionEyebrowClassName}>Learning in progress</p>
-          <h2 id="courses-heading" className={`${sectionHeadingClassName} mt-1`}>Courses &amp; certifications</h2>
+          <h2 id="courses-heading" className="mt-1 text-4xl font-extrabold tracking-[-0.05em] text-slate-950 sm:text-5xl dark:text-white">Courses &amp; certifications</h2>
         </div>
         <div className="grid gap-3 sm:grid-cols-2">
           <CourseCard
