@@ -45,9 +45,6 @@
     min-width: 320px;
     min-height: 100vh;
     background-color: var(--color-slate-50);
-    background-image: radial-gradient(circle, rgb(69 80 62 / 0.12) 1px, transparent 1px);
-    background-size: 24px 24px;
-    background-attachment: fixed;
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -55,7 +52,6 @@
 
   .dark body {
     background-color: var(--color-slate-950);
-    background-image: radial-gradient(circle, rgb(186 212 119 / 0.13) 1px, transparent 1px);
   }
 
   h1,

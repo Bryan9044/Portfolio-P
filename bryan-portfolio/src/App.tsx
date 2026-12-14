@@ -13,15 +13,6 @@ function App() {
 
   return (
     <div className="relative isolate min-h-screen overflow-hidden bg-transparent text-slate-800 transition-colors dark:text-slate-100">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -top-48 left-1/2 -z-10 h-[34rem] w-[52rem] -translate-x-1/2 rounded-full bg-indigo-200/50 blur-3xl dark:bg-indigo-950/50"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute right-[-12rem] top-[36rem] -z-10 h-80 w-80 rounded-full bg-sky-100/70 blur-3xl dark:bg-sky-950/30"
-      />
-
       <button
         type="button"
         onClick={() => setIsDark((current) => !current)}

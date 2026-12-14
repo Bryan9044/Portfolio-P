@@ -12,10 +12,10 @@ import CourseCard from './CourseCard'
 import ProjectCard from './ProjectCard'
 import TechBadge from './TechBadge'
 
-const sectionHeadingClassName = 'text-3xl font-extrabold tracking-[-0.045em] text-slate-950 sm:text-4xl dark:text-white'
-const sectionEyebrowClassName = 'text-sm font-semibold uppercase tracking-[0.16em] text-indigo-700 dark:text-indigo-300'
-const timelineCardClassName = 'relative rounded-[1.5rem] border border-slate-200/90 bg-white/85 p-5 shadow-sm shadow-slate-950/5 sm:p-7 dark:border-slate-800 dark:bg-slate-900/75 dark:shadow-black/10'
-const timelineDotClassName = 'absolute -left-[1.7rem] top-7 h-4 w-4 rounded-full border-4 border-slate-50 bg-indigo-600 ring-1 ring-indigo-200 sm:-left-[2.15rem] dark:border-slate-950 dark:bg-indigo-300 dark:ring-indigo-800'
+const sectionHeadingClassName = 'text-3xl font-bold tracking-[-0.035em] text-slate-950 sm:text-4xl dark:text-white'
+const sectionEyebrowClassName = 'text-sm font-semibold uppercase tracking-[0.12em] text-indigo-700 dark:text-indigo-300'
+const timelineCardClassName = 'relative rounded-2xl border border-slate-200/90 bg-white/90 p-5 shadow-sm shadow-slate-900/5 sm:p-7 dark:border-slate-800 dark:bg-slate-900/85 dark:shadow-black/10'
+const timelineDotClassName = 'absolute -left-[2.125rem] top-7 h-5 w-5 rounded-full border-[5px] border-slate-50 bg-indigo-600 ring-1 ring-indigo-300 dark:border-slate-950 dark:bg-indigo-300 dark:ring-indigo-700'
 
 export default function Body() {
   return (
@@ -41,7 +41,7 @@ export default function Body() {
           <p className={sectionEyebrowClassName}>Where I have contributed</p>
           <h2 id="experience-heading" className="mt-1 text-4xl font-extrabold tracking-[-0.05em] text-slate-950 sm:text-5xl dark:text-white">Experience</h2>
         </div>
-        <div className="ml-3 flex flex-col gap-5 border-l-2 border-indigo-200 pl-6 dark:border-indigo-900">
+        <div className="ml-3 flex flex-col gap-5 border-l-2 border-slate-300 pl-6 dark:border-slate-700">
           <article className={timelineCardClassName}>
             <span aria-hidden="true" className={timelineDotClassName} />
             <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
